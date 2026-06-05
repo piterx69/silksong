@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Hollow Knight: Silksong</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+   
+    <style>
+        :root {
+            --bs-primary-rgb: 179, 18, 47;      
+            --bs-secondary-rgb: 60, 20, 30;     
+        }
+        
+        .card-img-top {
+            height: 180px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary rounded" aria-label="Menu principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Silksong</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#tarjetas">Contenido</a></li>
+                        <li class="nav-item"><a class="nav-link disabled" aria-disabled="true">Proximamente</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"
+                                aria-expanded="false">Secciones</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#tarjetas">Personajes</a></li>
+                                <li><a class="dropdown-item" href="#tarjetas">Mundo</a></li>
+                                <li><a class="dropdown-item" href="#contacto">Contacto</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form role="search">
+                        <input class="form-control" type="search" placeholder="Buscar" aria-label="Buscar">
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="inicio">
+            <div class="px-3 pt-5 my-5 text-center border-bottom">
+                <h1 class="display-4 fw-bold text-body-emphasis">Hollow Knight: Silksong</h1>
+                <div class="col-lg-6 mx-auto">
+                    <p class="lead mb-4">
+                        La secuela del aclamado Metroidvania de Team Cherry. Ahora juegas como
+                        Hornet y escalas el reino de Pharloom, con nuevos enemigos, habilidades
+                        y un estilo artistico dibujado a mano.
+                    </p>
+                    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mb-5">
+                        <a href="#tarjetas" class="btn btn-primary btn-lg px-4 me-sm-3">Conocer mas</a>
+                        <a href="#contacto" class="btn btn-outline-secondary btn-lg px-4">Contacto</a>
+                    </div>
+                </div>
+                <div class="overflow-hidden" style="max-height: 45vh;">
+                    <div class="container px-5">
+                        <img src="hornet.png" class="img-fluid border rounded-3 shadow-lg mb-4"
+                            alt="Hornet, la protagonista de Silksong" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="tarjetas" class="container-xl p-3">
+            <div class="row justify-content-center gap-4">
+
+                <div class="col-xs-12 col-md-6 col-lg-4 col-xl-3 col-xxl d-flex">
+                    <div class="card" style="width: 18rem;">
+                        <img src="hornet.png" class="card-img-top" alt="Hornet">
+                        <div class="card-body">
+                            <h5 class="card-title">Hornet</h5>
+                            <p class="card-text">La protagonista. Agil y veloz, lucha con su aguja y usa el hilo de seda.</p>
+                            <a href="#" class="card-link">Detalles</a>
+                            <a href="#" class="card-link">Mas info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-md-6 col-lg-4 col-xl-3 col-xxl d-flex">
+                    <div class="card" style="width: 18rem;">
+                        <img src="mapa.png" class="card-img-top" alt="Mapa de Pharloom">
+                        <div class="card-body">
+                            <h5 class="card-title">Pharloom</h5>
+                            <p class="card-text">El nuevo reino que exploras: Bone Bottom, Greymoor, The Citadel y mucho mas.</p>
+                            <a href="#" class="card-link">Detalles</a>
+                            <a href="#" class="card-link">Mas info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-md-6 col-lg-4 col-xl-3 col-xxl d-flex">
+                    <div class="card" style="width: 18rem;">
+                        <img src="ciudadela.png" class="card-img-top" alt="La Ciudadela">
+                        <div class="card-body">
+                            <h5 class="card-title">La Ciudadela</h5>
+                            <p class="card-text">El punto mas alto del reino y meta de Hornet, lleno de lujo y peligro.</p>
+                            <a href="#" class="card-link">Detalles</a>
+                            <a href="#" class="card-link">Mas info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-md-6 col-lg-4 col-xl-3 col-xxl d-flex">
+                    <div class="card" style="width: 18rem;">
+                        <img src="jefes.png" class="card-img-top" alt="Jefes">
+                        <div class="card-body">
+                            <h5 class="card-title">Jefes</h5>
+                            <p class="card-text">Decenas de jefes con patrones unicos que ponen a prueba tus reflejos.</p>
+                            <a href="#" class="card-link">Detalles</a>
+                            <a href="#" class="card-link">Mas info</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-md-6 col-lg-4 col-xl-3 col-xxl d-flex">
+                    <div class="card" style="width: 18rem;">
+                        <img src="shellwood.png" class="card-img-top" alt="Shellwood">
+                        <div class="card-body">
+                            <h5 class="card-title">Exploracion</h5>
+                            <p class="card-text">Zonas como Shellwood, llenas de secretos, atajos y rutas escondidas.</p>
+                            <a href="#" class="card-link">Detalles</a>
+                            <a href="#" class="card-link">Mas info</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="contacto" class="container-fluid mt-3 mb-5">
+            <div class="row">
+                <div class="col p-0">
+                    <picture>
+                        <img src="ciudadela.png" alt="Escena del juego"
+                            class="object-fit-cover w-100 h-100" style="min-height: 320px;" />
+                    </picture>
+                </div>
+                <div class="col flex-grow-1">
+                    <div class="d-flex flex-column justify-content-center w-100 h-100 p-3">
+                        <h2>Contactanos</h2>
+                        <div class="mb-3 row">
+                            <label for="correo" class="col-sm-2 col-form-label">Correo</label>
+                            <div class="col-sm-10">
+                                <input type="email" class="form-control" id="correo" placeholder="correo@ejemplo.com">
+                            </div>
+                        </div>
+                        <div class="mb-3 row">
+                            <label for="clave" class="col-sm-2 col-form-label">Clave</label>
+                            <div class="col-sm-10">
+                                <input type="password" class="form-control" id="clave">
+                            </div>
+                        </div>
+                        <div class="row align-items-center">
+                            <label class="col-sm-2 col-form-label">Plataforma</label>
+                            <div class="col-sm-10">
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="op1" value="op1">
+                                    <label class="form-check-label" for="op1">PC</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="op2" value="op2">
+                                    <label class="form-check-label" for="op2">Switch</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="op3" value="op3" disabled>
+                                    <label class="form-check-label" for="op3">Otra (disabled)</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="py-5 bg-secondary bg-gradient">
+        <section class="container">
+            <div class="row">
+                <div class="col-6 col-md-2 mb-3">
+                    <h5>Juego</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#inicio" class="nav-link p-0 text-body-secondary">Inicio</a></li>
+                        <li class="nav-item mb-2"><a href="#tarjetas" class="nav-link p-0 text-body-secondary">Personajes</a></li>
+                        <li class="nav-item mb-2"><a href="#tarjetas" class="nav-link p-0 text-body-secondary">Mundo</a></li>
+                        <li class="nav-item mb-2"><a href="#tarjetas" class="nav-link p-0 text-body-secondary">Jefes</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-3">
+                    <h5>Enlaces</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#contacto" class="nav-link p-0 text-body-secondary">Contacto</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Acerca</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Clase</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-3">
+                    <h5>Team Cherry</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Hollow Knight</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Silksong</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-5 offset-md-1 mb-3">
+                    <form>
+                        <h5>Suscribete al boletin</h5>
+                        <p>Recibe noticias del juego.</p>
+                        <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                            <label for="boletin" class="visually-hidden">Correo</label>
+                            <input id="boletin" type="email" class="form-control" placeholder="Tu correo">
+                            <button class="btn btn-primary" type="button">Suscribirme</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+                <p class="mb-0">2026 - Hecho por Jefrey Estiven Gonzales Diaz.</p>
+                <ul class="list-unstyled d-flex mb-0">
+                    <li class="ms-3"><a class="link-body-emphasis" href="#">Instagram</a></li>
+                    <li class="ms-3"><a class="link-body-emphasis" href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>
